@@ -1,5 +1,4 @@
 ---
-slug: map-related-pages-embeddings
 title: 'How to use Screaming Frog + ChatGPT to map related pages at scale'
 description: 'Learn how to map related pages at scale using Screaming Frog and ChatGPT. No coding skills needed. Find related products, add internal links, and tag pages easily.'
 pubDate: 2024-07-11

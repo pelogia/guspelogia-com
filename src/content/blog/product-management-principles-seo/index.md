@@ -1,5 +1,4 @@
 ---
-slug: product-management-principles-seo
 title: How product management principles can make you a better SEO in 2026
 description: >-
   How thinking like a product manager — MVPs, causal impact analysis,

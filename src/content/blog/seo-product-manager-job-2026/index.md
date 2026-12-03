@@ -1,5 +1,4 @@
 ---
-slug: seo-product-manager-job-2026
 title: So… What does an SEO Product Manager do in 2026?
 description: >-
   Discover what an SEO Product Manager does in 2026, from building roadmaps and

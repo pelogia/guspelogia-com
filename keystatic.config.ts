@@ -32,6 +32,7 @@ export default config({
 				}),
 				heroImageAlt: fields.text({ label: 'Hero image alt text' }),
 				canonical: fields.text({ label: 'Canonical URL' }),
+				draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
 				content: fields.markdoc({
 					label: 'Content',
 					extension: 'md',

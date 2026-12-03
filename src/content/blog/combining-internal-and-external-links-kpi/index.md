@@ -1,5 +1,4 @@
 ---
-slug: combining-internal-and-external-links-kpi
 title: 'Combining the power of internal and external links to boost revenue [Template included]'
 description: 'A template for combining internal link score and backlink data to find which pages deserve a traffic and revenue boost.'
 pubDate: 2021-11-01

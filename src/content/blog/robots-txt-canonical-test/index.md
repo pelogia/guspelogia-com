@@ -1,5 +1,4 @@
 ---
-slug: robots-txt-canonical-test
 title: 'What happens when you block a page via robots.txt and add a canonical: a test'
 description: >-
   I ran two scenarios to understand how Google handles a robots.txt block

@@ -1,5 +1,4 @@
 ---
-slug: write-seo-dev-tickets
 title: 'Six simple tips for writing great SEO tickets'
 description: 'Detailed tips for SEOs to write better tickets to developers and get more work done'
 pubDate: 2024-01-27
