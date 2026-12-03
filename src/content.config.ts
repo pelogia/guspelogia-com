@@ -22,8 +22,8 @@ function convertMarkdocTablesToGfm(content: string): string {
 				return text
 					.split('\n')
 					.map((l) => l.trim())
-					.filter((l) => /^[-*]\s+/.test(l))
-					.map((l) => l.replace(/^[-*]\s+/, '').trim());
+					.filter((l) => /^[-*](\s|$)/.test(l))
+					.map((l) => l.replace(/^[-*]\s*/, '').trim());
 			}
 
 			const rows = sections.map(parseCells).filter((r) => r.length > 0);
