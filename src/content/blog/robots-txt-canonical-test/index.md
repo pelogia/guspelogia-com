@@ -17,7 +17,6 @@ What happens when a page is blocked via robots.txt, but has a canonical pointing
 - If the page was already indexed, Google will bypass the robots.txt and only read the final URL
 - If the page is unknown to Google, it'll respect robots.txt.
 
-\
 This is not new, but I was caught by surprise thinking I solved a problem. When I went to check before closing the ticket, I realized something was wrong.
 
 ## The setup
@@ -56,11 +55,10 @@ Google is looking at the final destination, and this is by design. I learned abo
 
 ## Scenario 2: The page was new, never indexed
 
-\
-After I made this post on LinkedIn, my good friend Paulo Andraus pointed that "Google won't find these URLs if they are new", so I decided to test both scenarios. He was right!\
-\
-The page in this scenario had never been indexed, Google had no prior knowledge of it. I applied the exact same treatment: blocked via `robots.txt`, canonical pointing to an indexable URL.\
-\
+After I made this post on LinkedIn, my good friend Paulo Andraus pointed that "Google won't find these URLs if they are new", so I decided to test both scenarios. He was right!
+
+The page in this scenario had never been indexed, Google had no prior knowledge of it. I applied the exact same treatment: blocked via `robots.txt`, canonical pointing to an indexable URL.
+
 This time, the robots.txt block held. It hit the `robots.txt` first, saw the block, and stopped there. It never reached the canonical tag and never discovered the destination through this path.\
 
 ![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.26.34.png)
@@ -69,8 +67,17 @@ This time, the robots.txt block held. It hit the `robots.txt` first, saw the blo
 
 ## Is this a GSC bug or will Google keep indexing the content in Scenario 1?
 
-Since GSC allows us to request reindexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title to include - drum roll - a new year!\
-\
+Since GSC allows us to request reindexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.
+
+I realized this is a hit-and-miss scenario. I updated the page in scenario one, did the same checks and suddenly Google returned a "blocked by robots.txt". I was very annoyed and not too far from writing an apology post. But I'm a little stubborn, so I did it again.
+
+A new URL, now with time stamps:
+
+12h51: Blocked on Robots.txt - https://www.guspelogia.com/business-case-menu-footer
+12h55: Add new canonical https://www.guspelogia.com/combining-internal-and-external-links-kpi
+13h27: Live test on GSC, page is indexable
+13h31: Updated the page title and checked again, GSC reads the new page title
+13h37: Requested URL to be indexed (I'll update once/if the page title changes on Google)
 
 ## Wrapping up
 
