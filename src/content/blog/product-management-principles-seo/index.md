@@ -1,5 +1,5 @@
 ---
-title: How product management principles can make you a better SEO
+title: How product management principles can make you a better SEO in 2026
 description: >-
   How thinking like a product manager — MVPs, causal impact analysis,
   cross-functional work — can make you a better SEO.
