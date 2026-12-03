@@ -1,4 +1,5 @@
 ---
+slug: business-case-menu-footer
 title: 'How to build a business case to revamp your menu and footer (and boost your rankings in the process)'
 description: 'How to build a business case for revamping your menu and footer links, and the ranking gains it can bring.'
 pubDate: 2022-03-23

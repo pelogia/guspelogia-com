@@ -1,4 +1,5 @@
 ---
+slug: google-preferred-sources-guide
 title: >-
   A guide to Google Preferred Sources: How to get instant visibility into AI
   Mode

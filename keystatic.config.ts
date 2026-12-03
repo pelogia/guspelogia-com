@@ -12,11 +12,12 @@ export default config({
 		blog: collection({
 			label: 'Blog Posts',
 			path: 'src/content/blog/*/',
-			slugField: 'title',
+			slugField: 'slug',
 			format: { contentField: 'content' },
 			entryLayout: 'content',
 			schema: {
-				title: fields.slug({ name: { label: 'Title' } }),
+				slug: fields.slug({ name: { label: 'Post ID (do not change)' } }),
+				title: fields.text({ label: 'Title', validation: { length: { min: 1 } } }),
 				description: fields.text({
 					label: 'Description (meta description)',
 					multiline: true,

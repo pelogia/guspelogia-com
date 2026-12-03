@@ -1,4 +1,5 @@
 ---
+slug: screaming-frog-chatgpt-paginas-relacionadas
 title: 'Como usar Screaming Frog + ChatGPT para mapear páginas relacionadas em escala'
 description: 'Descubra como usar o Screaming Frog e o ChatGPT para mapear milhares de páginas relacionadas em segundos. Aprenda sobre embeddings e a similaridade do cosseno.'
 pubDate: 2024-08-11
