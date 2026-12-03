@@ -25,11 +25,7 @@ export default config({
 				}),
 				pubDate: fields.date({ label: 'Publish date' }),
 				updatedDate: fields.date({ label: 'Updated date' }),
-				heroImage: fields.image({
-					label: 'Hero image',
-					directory: 'src/assets/uploads/blog',
-					publicPath: '../../../assets/uploads/blog/',
-				}),
+				heroImage: fields.text({ label: 'Hero image path' }),
 				heroImageAlt: fields.text({ label: 'Hero image alt text' }),
 				canonical: fields.text({ label: 'Canonical URL' }),
 				draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
@@ -46,10 +42,6 @@ export default config({
 						orderedList: true,
 						unorderedList: true,
 						link: true,
-						image: {
-							directory: 'src/assets/uploads/blog',
-							publicPath: '../../../assets/uploads/blog/',
-						},
 					},
 				}),
 			},
