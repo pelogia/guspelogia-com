@@ -78,7 +78,7 @@ Hours passed and the requested update never happened. In fact, the page got the 
 
 ## The culprit: robots.txt delayed update
 
-A few folks mentioned on my LinkedIn post that Google caches robots.txt. So I went to test that as well - and found the real issue.\
+A few folks mentioned on my LinkedIn post that Google caches robots.txt. So I went to test that as well - and found the real issue.
 
 - Pages removed from robots.txt are instantly available
 - Pages added to robots.txt take some time to be blocked\
