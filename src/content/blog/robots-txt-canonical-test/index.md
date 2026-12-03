@@ -29,7 +29,7 @@ I picked an indexed page, blocked via `robots.txt` and added a canonical to a se
 
 The first page had been live and indexed by Google for years. This week, I added a disallow rule on `robots.txt` and added a canonical pointing to another page that was already indexed and ranking.
 
-![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2013.39.46.png)
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2023.32.03.png)
 
 My initial expectation was that Google would stop crawling the blocked URL and return a "blocked by robots.txt" message. I know Google can discover any URL blocked via robots.txt through other methods (e.g. external links) but I was caught on a scenario where I had to stop Google from crawling a large number of pages and the majority of these didn't have internal links.
 
@@ -41,9 +41,9 @@ So I concluded: "Google effectively ignored the `robots.txt` block and followed 
 
 ## Then, since Google is still crawling the blocked page, would it index changes?
 
-Since GSC allows us to request indexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.
+Since GSC allows us to request indexing, I got a tad more curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.
 
-Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was intrigued, so I did the same test again, now taking notes of timestamps. I repeated the process with a new URL:
+Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was intrigued. So I did the same test again, now taking notes of timestamps. I repeated the process with a new URL:
 
 {% table %}
 - Time
