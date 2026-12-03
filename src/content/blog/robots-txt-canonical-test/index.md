@@ -7,68 +7,41 @@ description: >-
 pubDate: 2026-12-03
 draft: false
 ---
-I wrote this as a LinkedIn post and I got some eyebrows raised, so I decided to make the test public. Here's what I wrote:
-
-![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2010.58.35.png)
-
-What happens when a page is blocked via robots.txt, but has a canonical pointing to an indexable URL? What I wrote above is only partially right: the results depend whether Google already knows the page or not.
-
-- If the page was already indexed, Google will bypass the robots.txt and only read the final URL
-- If the page is unknown to Google, it'll respect robots.txt.
-
+This week I wrote a LinkedIn post asking:\
 \
-This is not new, but I was caught by surprise thinking I solved a problem. When I went to check before closing the ticket, I realized something was wrong.
+"What happens if a URL is 𝗯𝗹𝗼𝗰𝗸𝗲𝗱 𝘃𝗶𝗮 robots.txt 𝗯𝘂𝘁 𝗵𝗮𝘀 𝗮 𝗰𝗮𝗻𝗼𝗻𝗶𝗰𝗮𝗹 𝘁𝗼 𝗮𝗻𝗼𝘁𝗵𝗲𝗿, 𝗶𝗻𝗱𝗲𝘅𝗮𝗯𝗹𝗲 𝗨𝗥𝗟?"
 
-## The setup
+I claimed that Google bypass the robots.txt and still see the canonical URL.\
+\
+I was wrong, but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
 
-I used two pages on my own site for this test. Both received the same treatment: blocked via `robots.txt` and given a canonical tag pointing to a separate, indexable URL.
+First, I came to this scenario when I had to exclude a large number of pages from Google's index. I changed the URL structure + removed all internal links to these pages. It worked, crawled pages are decreasing in high speed. Just take that as face value, since it's not the point of this post.\
+\
+When the URL changed and the robots.txt was in place, I went to validate my changes, as you should always do. I added an URL to GSC Inspect URL - and Google could still index the page.
 
-### **Scenario One: Page is known to Google**
+I assumed Google was looking at the final destination, as it does when pages have redirects. Instead of showing a 301, it shows a 200. You can read "[Why Doesn’t GSC Live URL Test Show a 301 for Redirects?](https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/)" to understand that.
 
-- Page is indexed: [https://www.guspelogia.com/product-management-principles-seo](- https://www.guspelogia.com/product-management-principles-seo)
-- Later, blocked via robots.txt
-- However, page has canonical to another, indexable URL - [https://www.guspelogia.com/seo-product-manager-job](- https://www.guspelogia.com/seo-product-manager-job)
+Since I lot of folks were questioning my findings, I decided to put to test and document every step. First I'll show how I replicated the issue, then why, despite "proving" my findings, I was still wrong - and how I learned how long it takes for a robots.txt to update.
 
-### Scenario Two: Page is unknown to Google
+## Proving a point: Google ignores robots.txt if a canonical tag to an indexable URL
 
-- Page is new, not indexed: [https://www.guspelogia.com/seo-product-manager-job-2026](- https://www.guspelogia.com/seo-product-manager-job-2026)
-- Later, blocked via robots.txt
-- Has a canonical to another, indexable URL: [https://www.guspelogia.com/seo-product-manager-job](https://www.guspelogia.com/seo-product-manager-job)
-
-## Scenario 1: The page was already indexed
+I picked an indexed page, blocked via `robots.txt` and added a canonical to a second, indexable URL.
 
 The first page had been live and indexed by Google for years. This week, I added a disallow rule on `robots.txt` and added a canonical pointing to another page that was already indexed and ranking.
 
-![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.11.43.png)
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2013.39.46.png)
 
-My initial expectation was that Google would stop crawling the blocked URL and return a "blocked by robots.txt". I know Google can discover any URL blocked via robots.txt through other methods, such as external links, but I was caught on a scenario where I had to stop Google from crawling a large number of pages. I thought blocking the URLs via robots.txt would solve the issue, but when testing it, I realized I had to do more.\
+My initial expectation was that Google would stop crawling the blocked URL and return a "blocked by robots.txt" message. I know Google can discover any URL blocked via robots.txt through other methods (e.g. external links) but I was caught on a scenario where I had to stop Google from crawling a large number of pages and the majority of these didn't have internal links.
+
 \
-![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.36.29.png)
-
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.36.29.png)\
 *Even though this known URL had a robots.txt exclusion, GSC still rendered the page*
 
-Google effectively ignored the `robots.txt` block and followed the canonical to the destination URL. The indexable page at the other end was already known to Google, and that seemed to be enough for it to trust the signal and act on it — even though it couldn't re-crawl the source.
+So I concluded: "Google effectively ignored the `robots.txt` block and followed the canonical to the destination URL". Since Inspection URL doesn't report 301s but return a 200 instead, I thought it was just a little Google quirky thing.
 
-This makes sense when you think about how Google treats robots.txt: it's a crawling directive, not an indexing one. Google can still *know* a page exists without being able to crawl it. When it sees a canonical pointing to a URL it already trusts, it has enough information to consolidate.
+## Then, since Google is still crawling the blocked page, would it index changes?
 
-Google is looking at the final destination, and this is by design. I learned about it on this blog post a few months ago: [Why Doesn’t GSC Live URL Test Show a 301 for Redirects?](https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/).
-
-## Scenario 2: The page was new, never indexed
-
-\
-After I made this post on LinkedIn, my good friend Paulo Andraus pointed that "Google won't find these URLs if they are new", so I decided to test both scenarios. He was right!\
-\
-The page in this scenario had never been indexed, Google had no prior knowledge of it. I applied the exact same treatment: blocked via `robots.txt`, canonical pointing to an indexable URL.\
-\
-This time, the robots.txt block held. It hit the `robots.txt` first, saw the block, and stopped there. It never reached the canonical tag and never discovered the destination through this path.\
-
-![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.26.34.png)
-
-*First screenshot shows the Inspect URL results; Second shows the status after "Test Live URL"*
-
-## Is this a GSC bug or will Google keep indexing the content in Scenario 1?
-
-Since GSC allows us to request reindexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.\
+Since GSC allows us to request indexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.\
 \
 I realized this is a hit-and-miss scenario. I updated the page is scenario one, did the same checks and suddenly Google returned a "blocked by robots.txt". I was very annoyed and not too far from writing an apology post. But I'm a little stubborn, so I did it again.
 
