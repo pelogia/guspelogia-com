@@ -4,6 +4,7 @@ description: 'Descubra como usar o Screaming Frog e o ChatGPT para mapear milhar
 pubDate: 2024-08-11
 heroImage: ../../../assets/uploads/blog/screaming-frog-chatgpt-paginas-relacionadas/heroImage.png
 heroImageAlt: 'Como usar Screaming Frog + ChatGPT para mapear páginas relacionadas em escala'
+canonical: https://www.guspelogia.com/map-related-pages-embeddings
 ---
 
 Você gostaria de mapear milhares de páginas relacionadas em segundos? Neste artigo, vou te mostrar como. Você não precisa saber como programar - os LLMs escrevem todo o código em Python. Tudo o que você precisa é de um pouco de criatividade e paciência para testar até que o código funcione - ou usar o meu código que já funciona.
