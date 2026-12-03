@@ -75,11 +75,11 @@ A new URL, now with time stamps:
 
 | Time | Action |
 |------|--------|
-| 12h51 | Blocked on Robots.txt — [https://www.guspelogia.com/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer) |
-| 12h55 | Added canonical pointing to [https://www.guspelogia.com/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi) |
+| 12h51 | Blocked [/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer) via robots.txt |
+| 12h55 | Added canonical → [/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi) |
 | 13h27 | Live test on GSC — page is indexable |
-| 13h31 | Updated the page title and checked again — GSC reads the new page title |
-| 13h37 | Requested URL to be indexed (I'll update once/if the page title changes on Google) |
+| 13h31 | Updated page title — GSC reads the new title |
+| 13h37 | Requested indexing (I'll update once/if the page title changes on Google) |
 
 ![GSC URL Inspection showing business-case-menu-footer is indexable with the canonical declared](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2013.31.png)
 

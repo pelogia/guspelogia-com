@@ -98,7 +98,9 @@ input {
 	font-family: var(--font-body);
 }
 table {
-	width: 100%;
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
 	border-collapse: collapse;
 	font-size: 0.95em;
 }
