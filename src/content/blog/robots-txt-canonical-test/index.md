@@ -73,7 +73,7 @@ Hours passed and the requested update never happened. In fact, the page got the 
 
 ## The culprit: robots.txt delayed update
 
-A few folks mentioned on my LinkedIn post that Google caches robots.txt. So I went to test that as well - and found the real issue.
+A few folks mentioned on my LinkedIn post that Google caches `robots.txt`. So I went to test that as well - and found the real issue.
 
 - Pages removed from robots.txt are instantly available
 - Pages added to robots.txt take some time to be blocked
@@ -87,7 +87,11 @@ https://www.guspelogia.com/product-management-principles-seo
 https://www.guspelogia.com/screaming-frog-chatgpt-paginas-relacionadas
 https://www.guspelogia.com/business-case-menu-footer
 
-Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. After a one hour and three minutes, they finally became blocked via robots.txt.
+Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. **After a one hour and three minutes, they finally became blocked via robots.txt.**
+
+This happened despite GSC registering the new robots.txt version just a minute after it was updated. I also only learned today that GSC keeps a record `robots.txt` update.\
+\
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2021.04.58.png)
 
 To allow pages back on Google's index, the solution was instant. To remove them, took an hour. Any action I'd taken in between - including changing canonicals and doing a Inspect URL Live Test - would be accepted on GSC, but have no real effect.\
 \
