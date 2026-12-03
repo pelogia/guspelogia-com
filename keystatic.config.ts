@@ -12,12 +12,11 @@ export default config({
 		blog: collection({
 			label: 'Blog Posts',
 			path: 'src/content/blog/*/',
-			slugField: 'slug',
+			slugField: 'title',
 			format: { contentField: 'content' },
 			entryLayout: 'content',
 			schema: {
-				slug: fields.text({ label: 'Post ID (do not change)' }),
-				title: fields.text({ label: 'Title', validation: { length: { min: 1 } } }),
+				title: fields.slug({ name: { label: 'Title' } }),
 				description: fields.text({
 					label: 'Description (meta description)',
 					multiline: true,
@@ -25,10 +24,14 @@ export default config({
 				}),
 				pubDate: fields.date({ label: 'Publish date' }),
 				updatedDate: fields.date({ label: 'Updated date' }),
-				heroImage: fields.text({ label: 'Hero image path' }),
+				heroImage: fields.image({
+					label: 'Hero image',
+					directory: 'src/assets/uploads/blog',
+					publicPath: '../../../assets/uploads/blog/',
+				}),
 				heroImageAlt: fields.text({ label: 'Hero image alt text' }),
-				canonical: fields.text({ label: 'Canonical URL' }),
-				draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
+				canonical: fields.text({ label: 'Canonical URL (override)', validation: { length: { min: 0 } } }),
+				draft: fields.checkbox({ label: 'Draft (hidden from blog listing and RSS)', defaultValue: false }),
 				content: fields.markdoc({
 					label: 'Content',
 					extension: 'md',
@@ -42,6 +45,10 @@ export default config({
 						orderedList: true,
 						unorderedList: true,
 						link: true,
+						image: {
+							directory: 'src/assets/uploads/blog',
+							publicPath: '../../../assets/uploads/blog/',
+						},
 					},
 				}),
 			},

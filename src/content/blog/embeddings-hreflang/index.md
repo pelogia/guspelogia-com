@@ -1,5 +1,4 @@
 ---
-slug: embeddings-hreflang
 title: 'How to use embeddings to map hreflang tags at scale'
 description: 'Learn how to use vector embeddings to map hreflang tags at scale.'
 pubDate: 2026-02-22
