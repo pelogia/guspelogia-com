@@ -41,13 +41,27 @@ So I concluded: "Google effectively ignored the `robots.txt` block and followed 
 
 ## Then, since Google is still crawling the blocked page, would it index changes?
 
-Since GSC allows us to request indexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.\
-\
-I realized this is a hit-and-miss scenario. I updated the page is scenario one, did the same checks and suddenly Google returned a "blocked by robots.txt". I was very annoyed and not too far from writing an apology post. But I'm a little stubborn, so I did it again.
+Since GSC allows us to request indexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title.
 
-A new URL, now with time stamps:\
+Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was intrigued, so I did the same test again, now taking notes of timestamps. I repeated the process with a new URL:
+
+{% table %}
+- Time
+- Action
+- 
+---
+- 12h51
+- Blocked on Robots.txt
+- [https://www.guspelogia.com/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer)
+---
+- 
+- 
+- 
+{% /table %}
+
 \
-12h51: Blocked on Robots.txt - https://www.guspelogia.com/business-case-menu-footer\
+\
+:  - \
 12h55: Add new canonical https://www.guspelogia.com/combining-internal-and-external-links-kpi\
 13h27: Live test on GSC, page is indexable\
 13h31: Updated the page title and checked again, GSC reads the new page title\
