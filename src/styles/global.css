@@ -161,25 +161,11 @@ hr {
 }
 
 @media (max-width: 600px) {
-	thead {
-		display: none;
-	}
-	tr {
-		display: block;
-		padding: 0.6em 0;
-		border-bottom: 1px solid rgb(var(--line));
-	}
-	td {
-		display: block;
-		padding: 0.1em 0;
-		border: none;
-	}
-	td:first-child {
-		font-family: var(--font-mono);
-		font-size: 0.75em;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		color: rgb(var(--gray));
+	table {
+		display: table;
+		width: 100%;
+		overflow-x: visible;
+		font-size: 0.82em;
 	}
 }
 
