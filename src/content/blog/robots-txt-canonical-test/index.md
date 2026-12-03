@@ -58,18 +58,15 @@ Google is looking at the final destination, and this is by design. I learned abo
 ## Scenario 2: The page was new, never indexed
 
 \
-After I made this post on LinkedIn, my good friend Paulo Andraus pointed that
-
+After I made this post on LinkedIn, my good friend Paulo Andraus pointed that "Google won't find these URLs if they are new", so I decided to test both scenarios. He was right!\
 \
-The second page had never been indexed. Google had no prior knowledge of it. I applied the exact same treatment: blocked via `robots.txt`, canonical pointing to an indexable URL.
+The page in this scenario had never been indexed, Google had no prior knowledge of it. I applied the exact same treatment: blocked via `robots.txt`, canonical pointing to an indexable URL.\
+\
+This time, the robots.txt block held. It hit the `robots.txt` first, saw the block, and stopped there. It never reached the canonical tag and never discovered the destination through this path.\
 
-[IMAGE PLACEHOLDER: Screenshot of robots.txt block for scenario 2]
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.26.34.png)
 
-This time, the robots.txt block held. Because Google had never encountered the URL, it had no existing record of it. It hit the `robots.txt` first, saw the block, and stopped there. It never reached the canonical tag and never discovered the destination through this path.
-
-[IMAGE PLACEHOLDER: Google Search Console showing the URL was blocked by robots.txt]
-
-The canonical was essentially invisible. You can't follow a signal you've never seen.
+*First screenshot shows the Inspect URL results; Second shows the status after "Test Live URL"*
 
 ## What this tells us
 
