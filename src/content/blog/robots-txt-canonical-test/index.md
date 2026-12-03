@@ -1,5 +1,5 @@
 ---
-title: 'What happens when you block a page via robots.txt and add a canonical: a test'
+title: How long it takes for a robots.txt to update on GSC?
 description: >-
   I ran two scenarios to understand how Google handles a robots.txt block
   combined with a canonical tag — and the results are different depending on
@@ -7,13 +7,11 @@ description: >-
 pubDate: 2026-12-03
 draft: false
 ---
-This week I wrote a LinkedIn post asking:\
-\
-"What happens if a URL is 𝗯𝗹𝗼𝗰𝗸𝗲𝗱 𝘃𝗶𝗮 robots.txt 𝗯𝘂𝘁 𝗵𝗮𝘀 𝗮 𝗰𝗮𝗻𝗼𝗻𝗶𝗰𝗮𝗹 𝘁𝗼 𝗮𝗻𝗼𝘁𝗵𝗲𝗿, 𝗶𝗻𝗱𝗲𝘅𝗮𝗯𝗹𝗲 𝗨𝗥𝗟?"
+This week I wrote a LinkedIn post asking: "What happens if a URL is 𝗯𝗹𝗼𝗰𝗸𝗲𝗱 𝘃𝗶𝗮 robots.txt 𝗯𝘂𝘁 𝗵𝗮𝘀 𝗮 𝗰𝗮𝗻𝗼𝗻𝗶𝗰𝗮𝗹 𝘁𝗼 𝗮𝗻𝗼𝘁𝗵𝗲𝗿, 𝗶𝗻𝗱𝗲𝘅𝗮𝗯𝗹𝗲 𝗨𝗥𝗟?"
 
 I claimed that Google bypass the robots.txt and still see the canonical URL.\
 \
-I was wrong, but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
+I was wrong (below I explain why), but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
 
 First, I came to this scenario when I had to exclude a large number of pages from Google's index. I changed the URL structure + removed all internal links to these pages. It worked, crawled pages are decreasing in high speed. Just take that as face value, since it's not the point of this post.\
 \
@@ -48,29 +46,25 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 {% table %}
 - Time
 - Action
-- 
 ---
 - 12h51
-- Blocked on Robots.txt
-- [/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer)
+- Blocked /business-case-menu-footer on Robots.txt
 ---
 - 12h55
-- Add new canonical
-- [/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi)
+- Added a new canonical (/combining-internal-and-external-links-kpi) to the page above
 ---
 - 13h27
 - Live test on GSC, page is indexable
-- 
 ---
 - 13h31
 - Updated the page title and checked again, GSC reads the new page title
-- 
 ---
 - 13h37
 - Requested URL to be indexed.
-- 
 {% /table %}
 
+\
+I know these URLs are not valid canonicals of each other, I just wanted to \
 \
 Hours passed and the requested update never happened. In fact, the page got the indexed but blocked via robots.txt treatment.
 
