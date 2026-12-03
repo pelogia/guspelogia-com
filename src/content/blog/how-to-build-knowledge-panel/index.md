@@ -1,4 +1,5 @@
 ---
+slug: how-to-build-knowledge-panel
 title: 'How to build a Knowledge Panel for your name or brand'
 description: 'A step-by-step guide to building a Knowledge Panel for your name or brand using Wikidata, entity profiles and E-A-T signals.'
 pubDate: 2022-07-26

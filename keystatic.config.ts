@@ -16,7 +16,7 @@ export default config({
 			format: { contentField: 'content' },
 			entryLayout: 'content',
 			schema: {
-				slug: fields.slug({ name: { label: 'Post ID (do not change)' } }),
+				slug: fields.text({ label: 'Post ID (do not change)' }),
 				title: fields.text({ label: 'Title', validation: { length: { min: 1 } } }),
 				description: fields.text({
 					label: 'Description (meta description)',

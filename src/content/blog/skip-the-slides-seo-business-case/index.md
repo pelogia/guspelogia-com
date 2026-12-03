@@ -1,4 +1,5 @@
 ---
+slug: skip-the-slides-seo-business-case
 title: "Skip the slides: why writing a business case can be better for your SEO plans"
 description: 'Find another way to pitch your big SEO ideas and copy my template!'
 pubDate: 2023-09-25
