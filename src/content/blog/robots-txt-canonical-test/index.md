@@ -19,9 +19,9 @@ I assumed Google was looking at the final destination only, as it does when page
 
 Since I lot of folks were questioning my findings, I decided to put to test and document every step. First I'll show how I replicated the issue, then why, despite "proving" my findings, I was still wrong - and how I learned how long it takes for a robots.txt to update.\
 \
-I also need to credit [Abhishek Shukla](https://www.linkedin.com/in/abkseo1/), [Dave Smart](https://www.linkedin.com/in/davewsmart/) and [Paulo Andraus](https://www.pandraus.com/) for their insights and questions [on my original LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533840010194608128/) post and helping me investigate what happened.\
+I also need to credit [Abhishek Shukla](https://www.linkedin.com/in/abkseo1/), [Dave Smart](https://www.linkedin.com/in/davewsmart/) and [Paulo Andraus](https://www.pandraus.com/) for their insights and questions [on my original LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533840010194608128/) post, helping me investigate it further.\
 \
-Short in time? Go to the [last header](#the-culprit-robots-txt-delayed-update) for real finding (or take 10 minutes to read the journey).
+***Short in time? Go to the [last header](#the-culprit-robots-txt-delayed-update) for real finding (or take 10 minutes to read the journey).***
 
 ## Proving a point: Google ignores robots.txt if a canonical tag to an indexable URL
 
