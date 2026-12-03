@@ -3,7 +3,7 @@ slug: business-case-menu-footer
 title: 'How to build a business case to revamp your menu and footer'
 description: 'How to build a business case for revamping your menu and footer links, and the ranking gains it can bring.'
 pubDate: 2022-03-23
-updatedDate: 2023-08-20
+updatedDate: 2026-12-03
 heroImage: ../../../assets/uploads/blog/business-case-menu-footer/heroImage.png
 heroImageAlt: 'How to build a business case to revamp your menu and footer'
 canonical: https://www.guspelogia.com/combining-internal-and-external-links-kpi
