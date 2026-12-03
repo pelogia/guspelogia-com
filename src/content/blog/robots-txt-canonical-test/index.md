@@ -5,7 +5,7 @@ description: >-
   combined with a canonical tag — and the results are different depending on
   whether the page was already indexed.
 pubDate: 2026-12-03
-draft: true
+draft: false
 ---
 I wrote this as a LinkedIn post and I got some eyebrows raised, so I decided to make the test public. Here's what I wrote:
 
