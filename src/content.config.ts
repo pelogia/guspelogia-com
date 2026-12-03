@@ -118,6 +118,7 @@ const blog = defineCollection({
 			heroImage: z.optional(image()),
 			heroImageAlt: z.string().optional(),
 			canonical: z.string().url().optional(),
+			draft: z.boolean().optional(),
 		}),
 });
 

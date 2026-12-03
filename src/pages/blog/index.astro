@@ -7,9 +7,9 @@ import Header from '../../components/Header.astro';
 const pageTitle = 'SEO Blog | Gus Pelogia';
 const description = 'SEO, product management and technical search notes from Gus Pelogia, SEO Product Manager at Indeed.';
 
-const posts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
+const posts = (await getCollection('blog'))
+	.filter((post) => !post.data.draft)
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
 <!doctype html>

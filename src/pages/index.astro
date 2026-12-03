@@ -13,6 +13,7 @@ import portrait from '../assets/pages/home/gus-portrait.jpg';
 import heroStage from '../assets/pages/home/hero-stage.jpg';
 
 const recentPosts = (await getCollection('blog'))
+	.filter((post) => !post.data.draft)
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 3);
 ---
