@@ -3,7 +3,7 @@ title: 'How the Digital Markets Act is changing Google SERPs in Europe'
 description: "Discover how the DMA is reshaping Google's SERPs in Europe. Explore the impact on various industries and the changes already in effect."
 pubDate: 2024-02-19
 updatedDate: 2024-03-14
-heroImage: '../../../assets/uploads/blog/google-dma-serp-changes-cover.png'
+heroImage: ../../../assets/uploads/blog/google-dma-serp-changes/heroImage.png
 heroImageAlt: 'How the Digital Markets Act is changing Google SERPs in Europe'
 ---
 

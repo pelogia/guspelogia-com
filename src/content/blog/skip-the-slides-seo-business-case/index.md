@@ -3,7 +3,7 @@ title: "Skip the slides: why writing a business case can be better for your SEO 
 description: 'Find another way to pitch your big SEO ideas and copy my template!'
 pubDate: 2023-09-25
 updatedDate: 2023-09-28
-heroImage: '../../../assets/uploads/blog/skip-the-slides-seo-business-case-cover.png'
+heroImage: ../../../assets/uploads/blog/skip-the-slides-seo-business-case/heroImage.png
 heroImageAlt: 'Skip the slides: why writing a business case can be better for your SEO initiatives'
 ---
 

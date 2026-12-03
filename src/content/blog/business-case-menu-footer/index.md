@@ -3,7 +3,7 @@ title: 'How to build a business case to revamp your menu and footer (and boost y
 description: 'How to build a business case for revamping your menu and footer links, and the ranking gains it can bring.'
 pubDate: 2022-03-23
 updatedDate: 2023-08-20
-heroImage: '../../../assets/uploads/blog/business-case-menu-footer-cover.png'
+heroImage: ../../../assets/uploads/blog/business-case-menu-footer/heroImage.png
 heroImageAlt: 'How to build a business case to revamp your menu and footer'
 ---
 

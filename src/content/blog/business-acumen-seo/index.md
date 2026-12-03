@@ -3,7 +3,7 @@ title: 'Business acumen in SEO: four ways to adapt and do more meaningful work'
 description: 'Four real scenarios showing how business acumen helps SEOs prioritise, collaborate and do more meaningful work.'
 pubDate: 2023-08-10
 updatedDate: 2023-08-18
-heroImage: '../../../assets/uploads/blog/business-acumen-seo-cover.png'
+heroImage: ../../../assets/uploads/blog/business-acumen-seo/heroImage.png
 heroImageAlt: 'Business acumen in SEO: four ways to adapt and do more meaningful work'
 ---
 

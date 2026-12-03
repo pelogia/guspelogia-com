@@ -3,7 +3,7 @@ title: 'So... What does an SEO Product Manager do?'
 description: 'What an SEO Product Manager actually does, in their own words, with input from other SEO PMs in the field.'
 pubDate: 2023-08-20
 updatedDate: 2023-08-21
-heroImage: '../../../assets/uploads/blog/seo-product-manager-job-cover.jpg'
+heroImage: ../../../assets/uploads/blog/seo-product-manager-job/heroImage.jpg
 heroImageAlt: 'So... What does an SEO Product Manager do?'
 ---
 

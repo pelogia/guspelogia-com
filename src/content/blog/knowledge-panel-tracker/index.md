@@ -3,7 +3,7 @@ title: 'How to create your own Knowledge Panel / Entity Tracker on Google Sheets
 description: 'Learn how to create a Knowledge Panel Tracker on Google Sheets in 5 simple steps. Automate entity tracking with a free Google Sheets Tracker.'
 pubDate: 2024-12-02
 updatedDate: 2025-05-07
-heroImage: '../../../assets/uploads/blog/knowledge-panel-tracker-cover.png'
+heroImage: ../../../assets/uploads/blog/knowledge-panel-tracker/heroImage.png
 heroImageAlt: 'How to create your own Knowledge Panel / Entity Tracker on Google Sheets'
 ---
 

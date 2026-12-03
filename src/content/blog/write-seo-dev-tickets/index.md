@@ -3,7 +3,7 @@ title: 'Six simple tips for writing great SEO tickets'
 description: 'Detailed tips for SEOs to write better tickets to developers and get more work done'
 pubDate: 2024-01-27
 updatedDate: 2024-02-06
-heroImage: '../../../assets/uploads/blog/write-seo-dev-tickets-cover.png'
+heroImage: ../../../assets/uploads/blog/write-seo-dev-tickets/heroImage.png
 heroImageAlt: 'Six simple tips for writing great SEO tickets'
 ---
 

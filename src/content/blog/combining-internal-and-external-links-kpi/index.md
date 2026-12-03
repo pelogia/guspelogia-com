@@ -3,7 +3,7 @@ title: 'Combining the power of internal and external links to boost revenue [Tem
 description: 'A template for combining internal link score and backlink data to find which pages deserve a traffic and revenue boost.'
 pubDate: 2021-11-01
 updatedDate: 2023-08-20
-heroImage: '../../../assets/uploads/blog/combining-internal-and-external-links-kpi-cover.png'
+heroImage: ../../../assets/uploads/blog/combining-internal-and-external-links-kpi/heroImage.png
 heroImageAlt: 'Combining the power of internal and external links to boost revenue'
 ---
 
