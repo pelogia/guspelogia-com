@@ -6,6 +6,8 @@ description: >-
   combined with a canonical tag — and the results are different depending on
   whether the page was already indexed.
 pubDate: 2026-12-03
+heroImage: ../../../assets/uploads/blog/robots-txt-canonical-test/social.png
+heroImageAlt: 'GSC URL Inspection showing robots.txt block vs canonical test results side by side'
 draft: false
 ---
 I wrote this as a LinkedIn post and I got some eyebrows raised, so I decided to make the test public. Here's what I wrote:
