@@ -87,7 +87,7 @@ A new URL, now with time stamps:
 
 The two scenarios reveal something worth keeping in mind when you're trying to consolidate or clean up pages:
 
-- **If Google already knows the page**, a `robots.txt` block alone won't remove it from the index. Well, `robots.txt` was never meant to exclude a URL anyway, it's a crawling, not an indexing control. Although URLs that don't get crawled and don't appear in SERP pages used by humans tend to get crawled less and dropped from the index, it's not the right solution.
-- **If the page is new**, `robots.txt` does exactly what you'd expect. Google never reads the canonical, never reaches the destination, and the URL stays out of the index.
-
-The practical implication: if you're trying to consolidate old, indexed pages into a canonical equivalent, don't assume a `robots.txt` block will prevent Google from acting on the canonical.
+- Given there are different reactions to this — sometimes GSC respects robots, sometimes it doesn't — I wonder if this is a bug. Maybe GSC doesn't read robots.txt all the time? I left 40 minutes in between updating robots.txt > update canonical > check on GSC.
+- I'm still waiting to see if the page title change goes through. It didn't happen in the first 30 minutes.
+- Don't assume `robots.txt` or canonical tags will do what you expect. Test and validate. Canonicals are hints, not directives — it could even be that in some cases Google accepts the canonical, in others it doesn't (after all, none of these posts are really equivalent content, I just went berserk to test this).
+- Indexed pages blocked by `robots.txt` will not be removed from the index, as `robots.txt` is a crawling, not an indexing tool.
