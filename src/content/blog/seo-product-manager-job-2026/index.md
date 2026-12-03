@@ -6,6 +6,7 @@ description: >-
   to drive SEO impact.
 pubDate: 2026-11-01
 heroImage: ../../../assets/uploads/blog/seo-product-manager-job-2026/heroImage.JPEG
+canonical: https://www.guspelogia.com/seo-product-manager-job
 ---
 Back in 2023, I wrote [a blog post with this same title](https://www.guspelogia.com/seo-product-manager-job). It's time to update it. Product Managers working in SEO are still a niche within our (already niche) industry, and I imagine the experience of PMs varies widely from company to company.
 
