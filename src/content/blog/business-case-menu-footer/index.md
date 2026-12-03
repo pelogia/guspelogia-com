@@ -5,6 +5,7 @@ pubDate: 2022-03-23
 updatedDate: 2023-08-20
 heroImage: ../../../assets/uploads/blog/business-case-menu-footer/heroImage.png
 heroImageAlt: 'How to build a business case to revamp your menu and footer'
+canonical: https://www.guspelogia.com/combining-internal-and-external-links-kpi
 ---
 
 Most SEOs would agree that adding more internal links is a fairly efficient way to improve rankings for a blog, an asset or a commercial page. They'd probably also agree that manually updating links is boring and time-consuming.
