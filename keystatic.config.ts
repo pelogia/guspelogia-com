@@ -30,8 +30,6 @@ export default config({
 					publicPath: '../../../assets/uploads/blog/',
 				}),
 				heroImageAlt: fields.text({ label: 'Hero image alt text' }),
-				canonical: fields.text({ label: 'Canonical URL (override)', defaultValue: '' }),
-				draft: fields.checkbox({ label: 'Draft (hidden from blog listing and RSS)', defaultValue: false }),
 				content: fields.markdoc({
 					label: 'Content',
 					extension: 'md',
