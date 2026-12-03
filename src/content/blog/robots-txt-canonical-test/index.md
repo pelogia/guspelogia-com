@@ -72,8 +72,6 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 {% /table %}
 
 \
-![](Screenshot%202026-12-03%20at%2013.47.12.png)
-
 Hours passed and the requested update never happened. In fact, the page got the indexed but blocked via robots.txt treatment.
 
 ## The culprit: robots.txt delayed update
@@ -94,8 +92,6 @@ https://www.guspelogia.com/business-case-menu-footer
 
 Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. After a one hour and three minutes, they finally became blocked via robots.txt.
 
-[IMG].\
-\
 To allow pages back on Google's index, the solution was instant. To remove them, took an hour. Any action I'd taken in between - including changing canonicals and doing a Inspect URL Live Test - would be accepted on GSC, but have no real effect.\
 \
 I jumped the gun, tried to test too early (while robots.txt wasn't telling me truth) and reached the wrong conclusion.
