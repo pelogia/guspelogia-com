@@ -52,20 +52,24 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 ---
 - 12h51
 - Blocked on Robots.txt
-- [https://www.guspelogia.com/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer)
+- 
 ---
+- 12h55
+- Add new canonical
+- [https://www.guspelogia.com/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi)
+---
+- 13h27
+- Live test on GSC, page is indexable
 - 
+---
+- 13h31
+- Updated the page title and checked again, GSC reads the new page title
 - 
+---
+- 13h37
+- Requested URL to be indexed (I'll update once/if the page title changes on Google)
 - 
 {% /table %}
-
-\
-\
-:  - \
-12h55: Add new canonical https://www.guspelogia.com/combining-internal-and-external-links-kpi\
-13h27: Live test on GSC, page is indexable\
-13h31: Updated the page title and checked again, GSC reads the new page title\
-13h37: Requested URL to be indexed (I'll update once/if the page title changes on Google)
 
 \
 ![](Screenshot%202026-12-03%20at%2013.47.12.png)
