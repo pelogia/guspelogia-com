@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Disallow: /seo-product-manager-job-2026
+Disallow: /product-management-principles-seo
