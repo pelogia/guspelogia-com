@@ -1,5 +1,5 @@
 ---
-title: How long it takes for a robots.txt to update on GSC?
+title: How long it takes for a robots.txt to update GSC Inspect URL results?
 description: >-
   I ran two scenarios to understand how Google handles a robots.txt block
   combined with a canonical tag — and the results are different depending on
@@ -9,7 +9,7 @@ draft: false
 ---
 This week I wrote a LinkedIn post asking: "What happens if a URL is blocked via robots.txt but has a canonical to another, indexable URL?"
 
-I claimed that Google bypass the robots.txt and still see the canonical URL. I was wrong (below I explain why), but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
+I claimed that Google bypass the robots.txt and still see the canonical URL. I was wrong (below I explain why), but I learned something interesting on the way: **How long it takes for a robots.txt to update GSC Inspect URL results.**
 
 First, I came to this scenario when I had to exclude a large number of pages from Google's index. I changed the URL structure + removed all internal links to these pages. It worked, crawled pages are decreasing in high speed. Just take that as face value (you might have a different strategy for this).\
 \
@@ -19,11 +19,9 @@ I assumed Google was looking at the final destination only, as it does when page
 
 Since I lot of folks were questioning my findings, I decided to put to test and document every step. First I'll show how I replicated the issue, then why, despite "proving" my findings, I was still wrong - and how I learned how long it takes for a robots.txt to update.\
 \
-I also need to credit [Abhishek Shukla](https://www.linkedin.com/in/abkseo1/), [Dave Smart](https://www.linkedin.com/in/davewsmart/) and [Paulo Andraus](https://www.pandraus.com/) for their insights and questions [on my original LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533840010194608128/) post, helping me investigate it further.
+I also need to credit [Abhishek Shukla](https://www.linkedin.com/in/abkseo1/), [Dave Smart](https://www.linkedin.com/in/davewsmart/) and [Paulo Andraus](https://www.pandraus.com/) for their insights and questions [on my original LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533840010194608128/) post, helping me investigate it further.\
 
-```#the-culprit-robots-txt-delayed-update
-Short in time? Go to the last header for real finding (or take 10 minutes to read the journey).
-```
+*Short in time? Go to the last header for real finding (or take 10 minutes to read my journey).*
 
 ## Proving a point: Google ignores robots.txt if a canonical tag to an indexable URL
 
