@@ -52,11 +52,11 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 ---
 - 12h51
 - Blocked on Robots.txt
-- 
+- [/business-case-menu-footer](https://www.guspelogia.com/business-case-menu-footer)
 ---
 - 12h55
 - Add new canonical
-- [https://www.guspelogia.com/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi)
+- [/combining-internal-and-external-links-kpi](https://www.guspelogia.com/combining-internal-and-external-links-kpi)
 ---
 - 13h27
 - Live test on GSC, page is indexable
@@ -67,12 +67,32 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 - 
 ---
 - 13h37
-- Requested URL to be indexed (I'll update once/if the page title changes on Google)
+- Requested URL to be indexed.
 - 
 {% /table %}
 
 \
 ![](Screenshot%202026-12-03%20at%2013.47.12.png)
+
+Hours passed and the requested update never happened. In fact, the page got the indexed but blocked via robots.txt treatment.
+
+## The culprit: robots.txt delayed update
+
+A few folks mentioned on my LinkedIn post that Google caches robots.txt. So I went to test that as well - and found the real issue.\
+
+- Pages removed from robots.txt are instantly available
+- Pages added to robots.txt take some time to be blocked\
+
+Here's how I tested it. At 20h58, I removed multiple URLs from `Disallow:`. Instantly they were all available for crawling again. At this point, I had done the same test to five different URLs.
+
+At 21h00, I undid the changes, adding all these URLs back into `Disallow:`
+
+https://www.guspelogia.com/seo-product-manager-job-2026
+https://www.guspelogia.com/product-management-principles-seo
+https://www.guspelogia.com/screaming-frog-chatgpt-paginas-relacionadas
+https://www.guspelogia.com/business-case-menu-footer
+
+Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. After a full hour, they finally became blocked via robots.txt.
 
 ## Wrapping up
 
