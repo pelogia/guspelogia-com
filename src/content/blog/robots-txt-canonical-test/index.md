@@ -66,12 +66,16 @@ This time, the robots.txt block held. It hit the `robots.txt` first, saw the blo
 
 *First screenshot shows the Inspect URL results; Second shows the status after "Test Live URL"*
 
+## Is this a GSC bug or will Google keep indexing the content in Scenario 1?
+
+Since GSC allows us to request reindexing, I got curious: is Google still reading new content on this page I blocked via robots.txt? To test it, I did the most SEOy thing and updated the page title to include - drum roll - a new year!\
+\
+
 ## Wrapping up
 
 The two scenarios reveal something worth keeping in mind when you're trying to consolidate or clean up pages:
 
 - **If Google already knows the page**, a `robots.txt` block alone won't remove it from the index. Well, `robots.txt` was never meant to exclude a URL anyway, it's a crawling, not an indexing control. Although URLs that don't get crawled and don't appear in SERP pages used by humans tend to get crawled less and dropped from the index, it's not the right solution.
-
 - **If the page is new**, `robots.txt` does exactly what you'd expect. Google never reads the canonical, never reaches the destination, and the URL stays out of the index.
 
 The practical implication: if you're trying to consolidate old, indexed pages into a canonical equivalent, don't assume a `robots.txt` block will prevent Google from acting on the canonical.
