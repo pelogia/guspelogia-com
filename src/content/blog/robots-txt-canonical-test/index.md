@@ -17,11 +17,7 @@ What happens when a page is blocked via robots.txt, but has a canonical pointing
 - If the page is unknown to Google, it'll respect robots.txt.
 
 \
-This is not new. \
-
-[https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/](https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/)
-
-Here's how I ran this test
+This is not new, but I was caught by surprise thinking I solved a problem. When I went to check before closing the ticket, I realized something was wrong.
 
 ## The setup
 
@@ -47,7 +43,9 @@ The first page had been live and indexed by Google for years. This week, I added
 
 My initial expectation was that Google would stop crawling the blocked URL and return a "blocked by robots.txt". I know Google can discover any URL blocked via robots.txt through other methods, such as external links, but I was caught on a scenario where I had to stop Google from crawling a large number of pages. I thought blocking the URLs via robots.txt would solve the issue, but when testing it, I realized I had to do more.\
 \
-[IMAGE PLACEHOLDER: Google Search Console coverage / inspection tool showing the page status after the block]
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.36.29.png)
+
+*Even though this known URL had a robots.txt exclusion, GSC still rendered the page*
 
 Google effectively ignored the `robots.txt` block and followed the canonical to the destination URL. The indexable page at the other end was already known to Google, and that seemed to be enough for it to trust the signal and act on it — even though it couldn't re-crawl the source.
 
@@ -68,13 +66,12 @@ This time, the robots.txt block held. It hit the `robots.txt` first, saw the blo
 
 *First screenshot shows the Inspect URL results; Second shows the status after "Test Live URL"*
 
-## What this tells us
+## Wrapping up
 
 The two scenarios reveal something worth keeping in mind when you're trying to consolidate or clean up pages:
 
-- **If Google already knows the page**, a `robots.txt` block alone won't remove it from the index. Adding a canonical to an indexable URL can work — Google will still follow that signal even without being able to crawl the source. But you're relying on what Google already has cached.
+- **If Google already knows the page**, a `robots.txt` block alone won't remove it from the index. Well, `robots.txt` was never meant to exclude a URL anyway, it's a crawling, not an indexing control. Although URLs that don't get crawled and don't appear in SERP pages used by humans tend to get crawled less and dropped from the index, it's not the right solution.
+
 - **If the page is new**, `robots.txt` does exactly what you'd expect. Google never reads the canonical, never reaches the destination, and the URL stays out of the index.
 
-The practical implication: if you're trying to consolidate old, indexed pages into a canonical, don't assume a `robots.txt` block will prevent Google from acting on the canonical. It very likely will. And if you're launching a new page that you want to keep out of the index, `robots.txt` is effective — but only because Google hasn't had a chance to learn about the page yet.
-
-As always with Google: context matters. The same combination of signals can produce different outcomes depending on what Google already knows.
+The practical implication: if you're trying to consolidate old, indexed pages into a canonical equivalent, don't assume a `robots.txt` block will prevent Google from acting on the canonical.
