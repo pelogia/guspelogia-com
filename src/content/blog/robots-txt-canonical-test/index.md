@@ -92,13 +92,10 @@ https://www.guspelogia.com/product-management-principles-seo
 https://www.guspelogia.com/screaming-frog-chatgpt-paginas-relacionadas
 https://www.guspelogia.com/business-case-menu-footer
 
-Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. After a full hour, they finally became blocked via robots.txt.
+Every five minutes, opened Inspect URL and Rich Results Test and kept crawling one of these URLs. Over and over again. After a one hour and three minutes, they finally became blocked via robots.txt.
 
-## Wrapping up
-
-The two scenarios reveal something worth keeping in mind when you're trying to consolidate or clean up pages:
-
-- Given there are different reactions to this - sometimes GSC respect robots, sometimes it doesn't - I wonder if this is a bug. Maybe GSC doesn't read robots.txt all the time? I left 40 minutes in between updating robots.txt > update canonical > check on GSC.\
-- I'm still waiting to see if the page title change goes through. It didn't happen in the first 30 minutes.\
-- Don't assume `robots.txt`or canonical tags will do what you expect. Test and validate. Canonicals are directives, it could even be that in some cases do accept my canonical, some don't (after all, none of these posts are really equivalent, I just went berserk to test this.\
-- Indexed pages blocked by `robots.txt`will not be removed from the index, as `robots.txt`is a crawling, not indexing tool.
+[IMG].\
+\
+To allow pages back on Google's index, the solution was instant. To remove them, took an hour. Any action I'd taken in between - including changing canonicals and doing a Inspect URL Live Test - would be accepted on GSC, but have no real effect.\
+\
+I jumped the gun, tried to test too early (while robots.txt wasn't telling me truth) and reached the wrong conclusion.
