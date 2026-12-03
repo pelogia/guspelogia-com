@@ -30,6 +30,7 @@ export default config({
 					publicPath: '../../../assets/uploads/blog/',
 				}),
 				heroImageAlt: fields.text({ label: 'Hero image alt text' }),
+				canonical: fields.text({ label: 'Canonical URL' }),
 				content: fields.markdoc({
 					label: 'Content',
 					extension: 'md',
