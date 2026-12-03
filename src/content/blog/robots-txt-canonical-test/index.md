@@ -76,7 +76,7 @@ Hours passed and the requested update never happened. In fact, the page got the 
 A few folks mentioned on my LinkedIn post that Google caches robots.txt. So I went to test that as well - and found the real issue.
 
 - Pages removed from robots.txt are instantly available
-- Pages added to robots.txt take some time to be blocked\
+- Pages added to robots.txt take some time to be blocked
 
 Here's how I tested it. At 20h58, I removed multiple URLs from `Disallow:`. Instantly they were all available for crawling again. At this point, I had done the same test to five different URLs.
 
