@@ -7,19 +7,21 @@ description: >-
 pubDate: 2026-12-03
 draft: false
 ---
-This week I wrote a LinkedIn post asking: "What happens if a URL is 𝗯𝗹𝗼𝗰𝗸𝗲𝗱 𝘃𝗶𝗮 robots.txt 𝗯𝘂𝘁 𝗵𝗮𝘀 𝗮 𝗰𝗮𝗻𝗼𝗻𝗶𝗰𝗮𝗹 𝘁𝗼 𝗮𝗻𝗼𝘁𝗵𝗲𝗿, 𝗶𝗻𝗱𝗲𝘅𝗮𝗯𝗹𝗲 𝗨𝗥𝗟?"
+This week I wrote a LinkedIn post asking: "What happens if a URL is blocked via robots.txt but has a canonical to another, indexable URL?"
 
-I claimed that Google bypass the robots.txt and still see the canonical URL.\
+I claimed that Google bypass the robots.txt and still see the canonical URL. I was wrong (below I explain why), but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
+
+First, I came to this scenario when I had to exclude a large number of pages from Google's index. I changed the URL structure + removed all internal links to these pages. It worked, crawled pages are decreasing in high speed. Just take that as face value (you might have a different strategy for this).\
 \
-I was wrong (below I explain why), but I learned something interesting on the way: **How long it takes for a robots.txt to update.**
+When the URL changed and the robots.txt was in place, I went to validate my changes, as you should always do. I added an URL to GSC Inspect URL - and Google could still index the page. I tested multiple URLs, same thing happened.
 
-First, I came to this scenario when I had to exclude a large number of pages from Google's index. I changed the URL structure + removed all internal links to these pages. It worked, crawled pages are decreasing in high speed. Just take that as face value, since it's not the point of this post.\
+I assumed Google was looking at the final destination only, as it does when pages have redirects. Instead of showing a 301, it shows a 200. You can read "[Why Doesn’t GSC Live URL Test Show a 301 for Redirects?](https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/)" to understand that.
+
+Since I lot of folks were questioning my findings, I decided to put to test and document every step. First I'll show how I replicated the issue, then why, despite "proving" my findings, I was still wrong - and how I learned how long it takes for a robots.txt to update.\
 \
-When the URL changed and the robots.txt was in place, I went to validate my changes, as you should always do. I added an URL to GSC Inspect URL - and Google could still index the page.
-
-I assumed Google was looking at the final destination, as it does when pages have redirects. Instead of showing a 301, it shows a 200. You can read "[Why Doesn’t GSC Live URL Test Show a 301 for Redirects?](https://webenso.com/why-doesnt-gsc-live-url-test-show-a-301-for-redirects/)" to understand that.
-
-Since I lot of folks were questioning my findings, I decided to put to test and document every step. First I'll show how I replicated the issue, then why, despite "proving" my findings, I was still wrong - and how I learned how long it takes for a robots.txt to update.
+I also need to credit [Abhishek Shukla](https://www.linkedin.com/in/abkseo1/), [Dave Smart](https://www.linkedin.com/in/davewsmart/) and [Paulo Andraus](https://www.pandraus.com/) for their insights and questions [on my original LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533840010194608128/) post and helping me investigate what happened.\
+\
+Short in time? Go to the last header for real finding (or take 10 minutes to read the journey).
 
 ## Proving a point: Google ignores robots.txt if a canonical tag to an indexable URL
 
@@ -64,9 +66,10 @@ Shortly after, my next Inspect URL returned as "blocked by robots.txt". I was in
 {% /table %}
 
 \
-I know these URLs are not valid canonicals of each other, I just wanted to \
-\
+\*Ps: I know these URLs are not valid canonicals of each other, I just wanted to validate my test. I fixed the original URLs on this case, so I couldn't change again just for testing purposes. *\
 Hours passed and the requested update never happened. In fact, the page got the indexed but blocked via robots.txt treatment.
+
+![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2023.01.21.png)
 
 ## The culprit: robots.txt delayed update
 
