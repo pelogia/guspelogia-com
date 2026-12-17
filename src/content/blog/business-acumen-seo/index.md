@@ -1,19 +1,21 @@
 ---
 title: 'Business acumen in SEO: four ways to adapt and do more meaningful work'
-description: 'Four real scenarios showing how business acumen helps SEOs prioritise, collaborate and do more meaningful work.'
+description: >-
+  Four real scenarios showing how business acumen helps SEOs prioritise,
+  collaborate and do more meaningful work.
 pubDate: 2023-08-10
 updatedDate: 2023-08-18
 heroImage: ../../../assets/uploads/blog/business-acumen-seo/heroImage.png
 heroImageAlt: 'Business acumen in SEO: four ways to adapt and do more meaningful work'
+draft: false
 ---
-
 > Business acumen is a person's ability to understand various business scenarios and cope with them effectively. People with strong business acumen skills can better understand business issues, adapt and remain flexible during times of change, comprehend business operations and provide quality insight as to how to achieve goals and ensure business success.
->
+> 
 > — Business Acumen Skills: Definition and Examples, [Indeed Career Guide](https://www.indeed.com/career-advice/career-development/business-acumen-skills)
 
 As one advances in their SEO career, you realise that soft skills become more critical. Talking to stakeholders, finding solutions to roadblocks, proposing solutions when things change, getting creative with fewer resources, pitching complex ideas in a simple way. The list goes on.
 
-With time, business acumen also becomes an important skill. In this article, I'll give you a few scenarios where this knowledge is applicable and how it might help you to do more meaningful work, in less time.
+With time, business acumen also becomes an important skill. In this article, I'll give you a few scenarios where this knowledge is applicable and how it might help you to do more meaningful work, in less time
 
 ## Scenario 1: Who should own this project?
 
@@ -50,7 +52,7 @@ It's not that different when working in-house. Your peers care about "SEO things
 As Paige Ford says on the [Opinionated SEO Opinions podcast](https://thegray.company/blog/o-seo-o-tm-e10-opinions-about-in-house-enterprise-seo), tailoring your language will allow you to pitch, get buy-in, build trust and report on results in a much better way.
 
 > When I report on SEO, I don't ever say things like "our rankings" or "our indexing". Sometimes I don't even mention page speed or core web vitals. VPs don't care at all. So just really making sure you're using the language and tailoring your message to the right audience.
->
+> 
 > — [Paige Ford](https://www.linkedin.com/in/paigeford/), SEO Lead at Netflix
 
 ## Scenario 4: Look for project partners in other teams
