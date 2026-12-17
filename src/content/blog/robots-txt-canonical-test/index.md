@@ -37,7 +37,7 @@ My initial expectation was that Google would stop crawling the blocked URL and r
 ![](../../../assets/uploads/blog/robots-txt-canonical-test/Screenshot%202026-12-03%20at%2011.36.29.png)\
 *Even though this known URL had a robots.txt exclusion, GSC still rendered the page*
 
-So I concluded: "Google effectively ignored the `robots.txt` block and followed the canonical to the destination URL". Since Inspection URL doesn't report 301s but return a 200 instead, I thought it was just a little Google quirky thing.
+So I concluded: "Google effectively ignored the robots.txt block and followed the canonical to the destination URL". Since Inspection URL doesn't report 301s but return a 200 instead, I thought it was just a little Google quirky thing.
 
 ## Then, since Google is still crawling the blocked page, would it index changes?
 
