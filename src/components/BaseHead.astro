@@ -12,6 +12,7 @@ interface Props {
 	description: string;
 	image?: ImageMetadata;
 	canonical?: string;
+	noCanonical?: boolean;
 }
 
 // With flat-file build output (astro.config.mjs: build.format = 'file'),
@@ -25,7 +26,7 @@ if (pathname.endsWith('/index.html')) {
 } else if (pathname.endsWith('.html')) {
 	pathname = pathname.slice(0, -'.html'.length);
 }
-const { title, description, image = FallbackImage, canonical: canonicalOverride } = Astro.props;
+const { title, description, image = FallbackImage, canonical: canonicalOverride, noCanonical } = Astro.props;
 const canonicalURL = canonicalOverride ? new URL(canonicalOverride) : new URL(pathname, Astro.site);
 ---
 
@@ -48,7 +49,7 @@ const canonicalURL = canonicalOverride ? new URL(canonicalOverride) : new URL(pa
 <Font cssVariable="--font-mono" />
 
 <!-- Canonical URL -->
-<link rel="canonical" href={canonicalURL} />
+{!noCanonical && <link rel="canonical" href={canonicalURL} />}
 
 <!-- Primary Meta Tags -->
 <title>{title}</title>
